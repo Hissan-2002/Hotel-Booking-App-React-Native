@@ -1,0 +1,1052 @@
+{
+  "hotels": [
+    {
+      "id": "h001",
+      "name": "Serena Hotel Lahore",
+      "location": "Mall Road, Lahore",
+      "city": "Lahore",
+      "country": "Pakistan",
+      "pricePerNight": 25000,
+      "rating": 4.9,
+      "reviewCount": 245,
+      "isPopular": true,
+      "ownerName": "Ahmed Hassan",
+      "ownerPhone": "+923001234567",
+      "facilities": [
+        {
+          "name": "3 Bed"
+        },
+        {
+          "name": "2 Bath"
+        },
+        {
+          "name": "Pool"
+        },
+        {
+          "name": "Free WiFi"
+        },
+        {
+          "name": "Spa"
+        },
+        {
+          "name": "Restaurant"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945",
+        "https://images.unsplash.com/photo-1582719508461-905c673771fd",
+        "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+      ],
+      "description": "Luxury boutique hotel in the heart of Lahore offering world-class amenities and authentic Pakistani hospitality. Located near Mall Road with easy access to historical monuments."
+    },
+    {
+      "id": "h002",
+      "name": "Pearl Continental Lahore",
+      "location": "Shahrah-e-Quaid-e-Azam, Lahore",
+      "city": "Lahore",
+      "country": "Pakistan",
+      "pricePerNight": 22000,
+      "rating": 4.8,
+      "reviewCount": 312,
+      "isPopular": true,
+      "ownerName": "PC Group",
+      "ownerPhone": "+923001112233",
+      "facilities": [
+        {
+          "name": "2 Bed"
+        },
+        {
+          "name": "1 Bath"
+        },
+        {
+          "name": "Pool"
+        },
+        {
+          "name": "Free WiFi"
+        },
+        {
+          "name": "Gym"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa",
+        "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85"
+      ],
+      "description": "Five-star hotel offering luxurious rooms, multiple dining options, and excellent business facilities."
+    },
+    {
+      "id": "h003",
+      "name": "Avari Hotel Lahore",
+      "location": "Mall Road, Lahore",
+      "city": "Lahore",
+      "country": "Pakistan",
+      "pricePerNight": 21000,
+      "rating": 4.7,
+      "reviewCount": 198,
+      "isPopular": false,
+      "ownerName": "Avari Group",
+      "ownerPhone": "+923002223344",
+      "facilities": [
+        {
+          "name": "1 Bed"
+        },
+        {
+          "name": "1 Bath"
+        },
+        {
+          "name": "Free WiFi"
+        },
+        {
+          "name": "Restaurant"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1564501049412-61c2a3083791"
+      ],
+      "description": "Renowned for its hospitality, Avari offers a comfortable stay with excellent local cuisine."
+    },
+    {
+      "id": "h004",
+      "name": "Nishat Hotel Johar Town",
+      "location": "Johar Town, Lahore",
+      "city": "Lahore",
+      "country": "Pakistan",
+      "pricePerNight": 24000,
+      "rating": 4.8,
+      "reviewCount": 156,
+      "isPopular": true,
+      "ownerName": "Nishat Group",
+      "ownerPhone": "+923003334455",
+      "facilities": [
+        {
+          "name": "2 Bed"
+        },
+        {
+          "name": "2 Bath"
+        },
+        {
+          "name": "Pool"
+        },
+        {
+          "name": "Mall Access"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1582719508461-905c673771fd"
+      ],
+      "description": "Located adjacent to Emporium Mall, offering luxury and shopping convenience."
+    },
+    {
+      "id": "h005",
+      "name": "The Residency Hotel",
+      "location": "Gulberg, Lahore",
+      "city": "Lahore",
+      "country": "Pakistan",
+      "pricePerNight": 18000,
+      "rating": 4.5,
+      "reviewCount": 89,
+      "isPopular": false,
+      "ownerName": "Residency Mgmt",
+      "ownerPhone": "+923004445566",
+      "facilities": [
+        {
+          "name": "1 Bed"
+        },
+        {
+          "name": "1 Bath"
+        },
+        {
+          "name": "Free WiFi"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+      ],
+      "description": "A quiet and comfortable stay in the bustling area of Gulberg."
+    },
+    {
+      "id": "h006",
+      "name": "Movenpick Hotel Karachi",
+      "location": "Club Road, Karachi",
+      "city": "Karachi",
+      "country": "Pakistan",
+      "pricePerNight": 26000,
+      "rating": 4.8,
+      "reviewCount": 420,
+      "isPopular": true,
+      "ownerName": "Movenpick",
+      "ownerPhone": "+923005556677",
+      "facilities": [
+        {
+          "name": "2 Bed"
+        },
+        {
+          "name": "1 Bath"
+        },
+        {
+          "name": "Pool"
+        },
+        {
+          "name": "Free WiFi"
+        },
+        {
+          "name": "Gym"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85",
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945"
+      ],
+      "description": "Experience luxury in Karachi with state-of-the-art facilities and exceptional dining."
+    },
+    {
+      "id": "h007",
+      "name": "Pearl Continental Karachi",
+      "location": "Ziauddin Ahmed Road, Karachi",
+      "city": "Karachi",
+      "country": "Pakistan",
+      "pricePerNight": 25000,
+      "rating": 4.7,
+      "reviewCount": 380,
+      "isPopular": true,
+      "ownerName": "PC Group",
+      "ownerPhone": "+923006667788",
+      "facilities": [
+        {
+          "name": "2 Bed"
+        },
+        {
+          "name": "2 Bath"
+        },
+        {
+          "name": "Pool"
+        },
+        {
+          "name": "Spa"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa"
+      ],
+      "description": "A landmark hotel in Karachi offering premium services and comfort."
+    },
+    {
+      "id": "h008",
+      "name": "Avari Towers Karachi",
+      "location": "Fatima Jinnah Road, Karachi",
+      "city": "Karachi",
+      "country": "Pakistan",
+      "pricePerNight": 23000,
+      "rating": 4.6,
+      "reviewCount": 210,
+      "isPopular": false,
+      "ownerName": "Avari Group",
+      "ownerPhone": "+923007778899",
+      "facilities": [
+        {
+          "name": "1 Bed"
+        },
+        {
+          "name": "1 Bath"
+        },
+        {
+          "name": "Free WiFi"
+        },
+        {
+          "name": "Pool"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1564501049412-61c2a3083791"
+      ],
+      "description": "Towering above the city skyline, offering great views and excellent food."
+    },
+    {
+      "id": "h009",
+      "name": "Marriott Hotel Karachi",
+      "location": "Abdullah Haroon Road, Karachi",
+      "city": "Karachi",
+      "country": "Pakistan",
+      "pricePerNight": 27000,
+      "rating": 4.9,
+      "reviewCount": 510,
+      "isPopular": true,
+      "ownerName": "Marriott",
+      "ownerPhone": "+923008889900",
+      "facilities": [
+        {
+          "name": "2 Bed"
+        },
+        {
+          "name": "2 Bath"
+        },
+        {
+          "name": "Pool"
+        },
+        {
+          "name": "Gym"
+        },
+        {
+          "name": "Spa"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1582719508461-905c673771fd"
+      ],
+      "description": "Five-star luxury in the heart of Karachi with premium amenities."
+    },
+    {
+      "id": "h010",
+      "name": "Regent Plaza",
+      "location": "Shahrah-e-Faisal, Karachi",
+      "city": "Karachi",
+      "country": "Pakistan",
+      "pricePerNight": 16000,
+      "rating": 4.3,
+      "reviewCount": 140,
+      "isPopular": false,
+      "ownerName": "Regent Mgmt",
+      "ownerPhone": "+923009990011",
+      "facilities": [
+        {
+          "name": "1 Bed"
+        },
+        {
+          "name": "1 Bath"
+        },
+        {
+          "name": "Free WiFi"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+      ],
+      "description": "Conveniently located on Shahrah-e-Faisal, suitable for business travelers."
+    },
+    {
+      "id": "h011",
+      "name": "Serena Hotel Islamabad",
+      "location": "Khayaban-e-Suhrawardy, Islamabad",
+      "city": "Islamabad",
+      "country": "Pakistan",
+      "pricePerNight": 35000,
+      "rating": 4.9,
+      "reviewCount": 620,
+      "isPopular": true,
+      "ownerName": "Serena Group",
+      "ownerPhone": "+923011112233",
+      "facilities": [
+        {
+          "name": "2 Bed"
+        },
+        {
+          "name": "2 Bath"
+        },
+        {
+          "name": "Pool"
+        },
+        {
+          "name": "Spa"
+        },
+        {
+          "name": "Gym"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945"
+      ],
+      "description": "A stunning architectural landmark offering unparalleled luxury in the capital."
+    },
+    {
+      "id": "h012",
+      "name": "Marriott Hotel Islamabad",
+      "location": "Aga Khan Road, Islamabad",
+      "city": "Islamabad",
+      "country": "Pakistan",
+      "pricePerNight": 32000,
+      "rating": 4.8,
+      "reviewCount": 550,
+      "isPopular": true,
+      "ownerName": "Marriott",
+      "ownerPhone": "+923012223344",
+      "facilities": [
+        {
+          "name": "2 Bed"
+        },
+        {
+          "name": "1 Bath"
+        },
+        {
+          "name": "Free WiFi"
+        },
+        {
+          "name": "Pool"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1582719508461-905c673771fd"
+      ],
+      "description": "Premium hotel located near the Margalla Hills and important government buildings."
+    },
+    {
+      "id": "h013",
+      "name": "Centaurus Hotel Suites",
+      "location": "F-8, Islamabad",
+      "city": "Islamabad",
+      "country": "Pakistan",
+      "pricePerNight": 28000,
+      "rating": 4.7,
+      "reviewCount": 310,
+      "isPopular": false,
+      "ownerName": "Centaurus Mgmt",
+      "ownerPhone": "+923013334455",
+      "facilities": [
+        {
+          "name": "3 Bed"
+        },
+        {
+          "name": "2 Bath"
+        },
+        {
+          "name": "Mall Access"
+        },
+        {
+          "name": "Gym"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa"
+      ],
+      "description": "Luxury suites within the iconic Centaurus Mall complex."
+    },
+    {
+      "id": "h014",
+      "name": "Ramada by Wyndham Islamabad",
+      "location": "Club Road, Islamabad",
+      "city": "Islamabad",
+      "country": "Pakistan",
+      "pricePerNight": 24000,
+      "rating": 4.6,
+      "reviewCount": 245,
+      "isPopular": false,
+      "ownerName": "Wyndham",
+      "ownerPhone": "+923014445566",
+      "facilities": [
+        {
+          "name": "1 Bed"
+        },
+        {
+          "name": "1 Bath"
+        },
+        {
+          "name": "Free WiFi"
+        },
+        {
+          "name": "Pool"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1564501049412-61c2a3083791"
+      ],
+      "description": "Comfortable stay near Rawal Lake with beautiful views."
+    },
+    {
+      "id": "h015",
+      "name": "Envoy Continental",
+      "location": "Blue Area, Islamabad",
+      "city": "Islamabad",
+      "country": "Pakistan",
+      "pricePerNight": 15000,
+      "rating": 4.4,
+      "reviewCount": 120,
+      "isPopular": false,
+      "ownerName": "Envoy Group",
+      "ownerPhone": "+923015556677",
+      "facilities": [
+        {
+          "name": "1 Bed"
+        },
+        {
+          "name": "1 Bath"
+        },
+        {
+          "name": "Free WiFi"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+      ],
+      "description": "Affordable and central location in the Blue Area business district."
+    },
+    {
+      "id": "h016",
+      "name": "Hunza Serena Inn",
+      "location": "Karimabad, Hunza",
+      "city": "Hunza",
+      "country": "Pakistan",
+      "pricePerNight": 22000,
+      "rating": 4.9,
+      "reviewCount": 340,
+      "isPopular": true,
+      "ownerName": "Serena Group",
+      "ownerPhone": "+923016667788",
+      "facilities": [
+        {
+          "name": "2 Bed"
+        },
+        {
+          "name": "1 Bath"
+        },
+        {
+          "name": "Mountain Views"
+        },
+        {
+          "name": "Free WiFi"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1506905925346-21bda4d32df4",
+        "https://images.unsplash.com/photo-1542401886-65d27afda266"
+      ],
+      "description": "Breathtaking views of Mount Rakaposhi and traditional architecture."
+    },
+    {
+      "id": "h017",
+      "name": "Luxus Hunza",
+      "location": "Attabad Lake, Hunza",
+      "city": "Hunza",
+      "country": "Pakistan",
+      "pricePerNight": 28000,
+      "rating": 4.8,
+      "reviewCount": 210,
+      "isPopular": true,
+      "ownerName": "Luxus Group",
+      "ownerPhone": "+923017778899",
+      "facilities": [
+        {
+          "name": "2 Bed"
+        },
+        {
+          "name": "2 Bath"
+        },
+        {
+          "name": "Lake View"
+        },
+        {
+          "name": "Free WiFi"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa"
+      ],
+      "description": "Premium resort located directly on the shores of the stunning Attabad Lake."
+    },
+    {
+      "id": "h018",
+      "name": "Eagle's Nest Hotel",
+      "location": "Duikar, Hunza",
+      "city": "Hunza",
+      "country": "Pakistan",
+      "pricePerNight": 15000,
+      "rating": 4.7,
+      "reviewCount": 450,
+      "isPopular": true,
+      "ownerName": "Ali Baig",
+      "ownerPhone": "+923018889900",
+      "facilities": [
+        {
+          "name": "1 Bed"
+        },
+        {
+          "name": "1 Bath"
+        },
+        {
+          "name": "Viewpoint"
+        },
+        {
+          "name": "Restaurant"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1564501049412-61c2a3083791"
+      ],
+      "description": "Famous for offering the best sunrise and sunset views in the entire valley."
+    },
+    {
+      "id": "h019",
+      "name": "Hard Rock Hunza",
+      "location": "Eagle's Nest Road, Hunza",
+      "city": "Hunza",
+      "country": "Pakistan",
+      "pricePerNight": 18000,
+      "rating": 4.6,
+      "reviewCount": 120,
+      "isPopular": false,
+      "ownerName": "Hard Rock Resort",
+      "ownerPhone": "+923019990011",
+      "facilities": [
+        {
+          "name": "2 Bed"
+        },
+        {
+          "name": "1 Bath"
+        },
+        {
+          "name": "Mountain Views"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+      ],
+      "description": "Modern amenities mixed with traditional hospitality."
+    },
+    {
+      "id": "h020",
+      "name": "Fairy Meadows Hotel Hunza",
+      "location": "Aliabad, Hunza",
+      "city": "Hunza",
+      "country": "Pakistan",
+      "pricePerNight": 12000,
+      "rating": 4.4,
+      "reviewCount": 95,
+      "isPopular": false,
+      "ownerName": "FM Group",
+      "ownerPhone": "+923021112233",
+      "facilities": [
+        {
+          "name": "1 Bed"
+        },
+        {
+          "name": "1 Bath"
+        },
+        {
+          "name": "Free WiFi"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1582719508461-905c673771fd"
+      ],
+      "description": "A budget-friendly yet comfortable option for travelers exploring the valley."
+    },
+    {
+      "id": "h021",
+      "name": "Pearl Continental Peshawar",
+      "location": "Khyber Road, Peshawar",
+      "city": "Peshawar",
+      "country": "Pakistan",
+      "pricePerNight": 20000,
+      "rating": 4.7,
+      "reviewCount": 210,
+      "isPopular": true,
+      "ownerName": "PC Group",
+      "ownerPhone": "+923022223344",
+      "facilities": [
+        {
+          "name": "2 Bed"
+        },
+        {
+          "name": "1 Bath"
+        },
+        {
+          "name": "Pool"
+        },
+        {
+          "name": "Gym"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945"
+      ],
+      "description": "The premier luxury hotel in Peshawar offering top-notch security and services."
+    },
+    {
+      "id": "h022",
+      "name": "Shelton House",
+      "location": "Saddar, Peshawar",
+      "city": "Peshawar",
+      "country": "Pakistan",
+      "pricePerNight": 12000,
+      "rating": 4.5,
+      "reviewCount": 130,
+      "isPopular": false,
+      "ownerName": "Shelton Mgmt",
+      "ownerPhone": "+923023334455",
+      "facilities": [
+        {
+          "name": "1 Bed"
+        },
+        {
+          "name": "1 Bath"
+        },
+        {
+          "name": "Free WiFi"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa"
+      ],
+      "description": "A well-known boutique guest house in the cantonment area."
+    },
+    {
+      "id": "h023",
+      "name": "Amin Hotel",
+      "location": "GT Road, Peshawar",
+      "city": "Peshawar",
+      "country": "Pakistan",
+      "pricePerNight": 9000,
+      "rating": 4.2,
+      "reviewCount": 85,
+      "isPopular": false,
+      "ownerName": "Amin Khan",
+      "ownerPhone": "+923024445566",
+      "facilities": [
+        {
+          "name": "1 Bed"
+        },
+        {
+          "name": "1 Bath"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+      ],
+      "description": "Budget accommodation with easy access to the main transit routes."
+    },
+    {
+      "id": "h024",
+      "name": "Greens Hotel",
+      "location": "Saddar Road, Peshawar",
+      "city": "Peshawar",
+      "country": "Pakistan",
+      "pricePerNight": 11000,
+      "rating": 4.3,
+      "reviewCount": 110,
+      "isPopular": false,
+      "ownerName": "Greens Mgmt",
+      "ownerPhone": "+923025556677",
+      "facilities": [
+        {
+          "name": "1 Bed"
+        },
+        {
+          "name": "1 Bath"
+        },
+        {
+          "name": "Restaurant"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1564501049412-61c2a3083791"
+      ],
+      "description": "Comfortable stay near the bustling Saddar bazaar."
+    },
+    {
+      "id": "h025",
+      "name": "Peshawar Heritage Inn",
+      "location": "Qissa Khawani Bazaar, Peshawar",
+      "city": "Peshawar",
+      "country": "Pakistan",
+      "pricePerNight": 10000,
+      "rating": 4.6,
+      "reviewCount": 90,
+      "isPopular": false,
+      "ownerName": "Tariq Ali",
+      "ownerPhone": "+923026667788",
+      "facilities": [
+        {
+          "name": "1 Bed"
+        },
+        {
+          "name": "1 Bath"
+        },
+        {
+          "name": "Historic Location"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1582719508461-905c673771fd"
+      ],
+      "description": "Experience the history of the Storytellers Bazaar."
+    },
+    {
+      "id": "h026",
+      "name": "Quetta Serena Hotel",
+      "location": "Zarghoon Road, Quetta",
+      "city": "Quetta",
+      "country": "Pakistan",
+      "pricePerNight": 22000,
+      "rating": 4.8,
+      "reviewCount": 260,
+      "isPopular": true,
+      "ownerName": "Serena Group",
+      "ownerPhone": "+923027778899",
+      "facilities": [
+        {
+          "name": "2 Bed"
+        },
+        {
+          "name": "1 Bath"
+        },
+        {
+          "name": "Pool"
+        },
+        {
+          "name": "Garden"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945"
+      ],
+      "description": "An oasis of luxury blending traditional Baloch architecture with modern comfort."
+    },
+    {
+      "id": "h027",
+      "name": "Lourdes Hotel",
+      "location": "Staff College Road, Quetta",
+      "city": "Quetta",
+      "country": "Pakistan",
+      "pricePerNight": 14000,
+      "rating": 4.5,
+      "reviewCount": 150,
+      "isPopular": false,
+      "ownerName": "Lourdes Mgmt",
+      "ownerPhone": "+923028889900",
+      "facilities": [
+        {
+          "name": "1 Bed"
+        },
+        {
+          "name": "1 Bath"
+        },
+        {
+          "name": "Free WiFi"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa"
+      ],
+      "description": "Historic boutique hotel known for its peaceful environment."
+    },
+    {
+      "id": "h028",
+      "name": "Quetta Club Hotel",
+      "location": "Club Road, Quetta",
+      "city": "Quetta",
+      "country": "Pakistan",
+      "pricePerNight": 16000,
+      "rating": 4.6,
+      "reviewCount": 110,
+      "isPopular": false,
+      "ownerName": "Quetta Club",
+      "ownerPhone": "+923029990011",
+      "facilities": [
+        {
+          "name": "2 Bed"
+        },
+        {
+          "name": "1 Bath"
+        },
+        {
+          "name": "Gym"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1564501049412-61c2a3083791"
+      ],
+      "description": "Exclusive accommodation offering excellent recreational facilities."
+    },
+    {
+      "id": "h029",
+      "name": "Gold City Hotel",
+      "location": "M.A. Jinnah Road, Quetta",
+      "city": "Quetta",
+      "country": "Pakistan",
+      "pricePerNight": 10000,
+      "rating": 4.3,
+      "reviewCount": 95,
+      "isPopular": false,
+      "ownerName": "Gold City",
+      "ownerPhone": "+923031112233",
+      "facilities": [
+        {
+          "name": "1 Bed"
+        },
+        {
+          "name": "1 Bath"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+      ],
+      "description": "Central location perfect for business travelers."
+    },
+    {
+      "id": "h030",
+      "name": "Bloom Star Hotel",
+      "location": "Stewart Road, Quetta",
+      "city": "Quetta",
+      "country": "Pakistan",
+      "pricePerNight": 12000,
+      "rating": 4.4,
+      "reviewCount": 80,
+      "isPopular": false,
+      "ownerName": "Bloom Mgmt",
+      "ownerPhone": "+923032223344",
+      "facilities": [
+        {
+          "name": "1 Bed"
+        },
+        {
+          "name": "1 Bath"
+        },
+        {
+          "name": "Free WiFi"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1582719508461-905c673771fd"
+      ],
+      "description": "Clean, comfortable, and affordable stay in the city center."
+    },
+    {
+      "id": "h031",
+      "name": "Gilgit Serena Hotel",
+      "location": "Jutial, Gilgit",
+      "city": "Gilgit",
+      "country": "Pakistan",
+      "pricePerNight": 24000,
+      "rating": 4.8,
+      "reviewCount": 290,
+      "isPopular": true,
+      "ownerName": "Serena Group",
+      "ownerPhone": "+923033334455",
+      "facilities": [
+        {
+          "name": "2 Bed"
+        },
+        {
+          "name": "1 Bath"
+        },
+        {
+          "name": "Mountain Views"
+        },
+        {
+          "name": "Garden"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1506905925346-21bda4d32df4"
+      ],
+      "description": "Stunning eco-friendly luxury with views of the Karakoram range."
+    },
+    {
+      "id": "h032",
+      "name": "Ramada Gilgit",
+      "location": "River View Road, Gilgit",
+      "city": "Gilgit",
+      "country": "Pakistan",
+      "pricePerNight": 20000,
+      "rating": 4.7,
+      "reviewCount": 150,
+      "isPopular": false,
+      "ownerName": "Wyndham",
+      "ownerPhone": "+923034445566",
+      "facilities": [
+        {
+          "name": "2 Bed"
+        },
+        {
+          "name": "1 Bath"
+        },
+        {
+          "name": "River View"
+        }
+      ],
+      "imageUrls": [
+        "https://cf.bstatic.com/xdata/images/hotel/max1024x768/637857118.jpg?k=1adf18cd0bc641a147bb392b58f90d0f412c6ceb18a3a734b185e7324bb01f59&o="
+      ],
+      "description": "Modern comfort overlooking the beautiful Gilgit River."
+    },
+    {
+      "id": "h033",
+      "name": "Park Hotel",
+      "location": "Airport Road, Gilgit",
+      "city": "Gilgit",
+      "country": "Pakistan",
+      "pricePerNight": 12000,
+      "rating": 4.4,
+      "reviewCount": 110,
+      "isPopular": false,
+      "ownerName": "Park Mgmt",
+      "ownerPhone": "+923035556677",
+      "facilities": [
+        {
+          "name": "1 Bed"
+        },
+        {
+          "name": "1 Bath"
+        },
+        {
+          "name": "Free WiFi"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1564501049412-61c2a3083791"
+      ],
+      "description": "Conveniently located near the airport, ideal for transit."
+    },
+    {
+      "id": "h034",
+      "name": "Riveria Hotel Gilgit",
+      "location": "Chinar Bagh, Gilgit",
+      "city": "Gilgit",
+      "country": "Pakistan",
+      "pricePerNight": 14000,
+      "rating": 4.5,
+      "reviewCount": 90,
+      "isPopular": false,
+      "ownerName": "Riveria Mgmt",
+      "ownerPhone": "+923036667788",
+      "facilities": [
+        {
+          "name": "1 Bed"
+        },
+        {
+          "name": "1 Bath"
+        },
+        {
+          "name": "Restaurant"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa"
+      ],
+      "description": "Cozy rooms with local wooden interiors and great food."
+    },
+    {
+      "id": "h035",
+      "name": "Rupal Inn",
+      "location": "Babar Road, Gilgit",
+      "city": "Gilgit",
+      "country": "Pakistan",
+      "pricePerNight": 10000,
+      "rating": 4.3,
+      "reviewCount": 75,
+      "isPopular": false,
+      "ownerName": "Rupal Group",
+      "ownerPhone": "+923037778899",
+      "facilities": [
+        {
+          "name": "1 Bed"
+        },
+        {
+          "name": "1 Bath"
+        }
+      ],
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+      ],
+      "description": "Affordable comfort for backpackers and travelers."
+    }
+  ]
+}

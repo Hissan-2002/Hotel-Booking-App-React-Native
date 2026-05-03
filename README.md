@@ -1,50 +1,88 @@
-# Welcome to your Expo app 👋
+# MANZIL - Boutique Hotel Booking 🏨
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+**MANZIL** (meaning 'Destination') is a premium, fully functional hotel booking application prototype designed specifically for the Pakistani market. It offers a sleek, modern interface for users to discover and book boutique hotels, mountain resorts, and luxury stays across Pakistan.
 
-## Get started
+## ✨ Key Features
 
-1. Install dependencies
+- **Robust Authentication**: Secure Email/Password sign-in and sign-up powered by Firebase Auth.
+- **Smart Hotel Catalog**: Browse a curated list of hotels across major Pakistani cities with real-time ratings and details.
+- **Dynamic Search**: Filter hotels by name or city with instant UI updates.
+- **Advanced Booking System**:
+    - Real-time booking persistence in Firestore.
+    - Multi-stage cancellation flow (Cancel status vs. Permanent Removal).
+    - Prevention of duplicate/double bookings.
+- **Favorites System**: Save and manage your favorite properties with real-time synchronization across the app.
+- **Detailed Hotel Profiles**: 
+    - High-quality image galleries.
+    - Comprehensive facility lists with unique, mapped icons (WiFi, Pool, Spa, etc.).
+    - Direct communication options (Call/Message) with property owners.
+- **User Profile Management**: Customize your profile with name, phone, and avatar uploads (powered by `expo-image-picker`).
+- **Modern UI/UX**:
+    - Edge-to-edge design with full Safe Area support for modern devices.
+    - Smooth transitions using React Native Reanimated.
+    - Premium teal-themed aesthetics with glassmorphism and modern typography.
 
-   ```bash
-   npm install
-   ```
+## 🛠️ Tech Stack
 
-2. Start the app
+- **Framework**: [React Native](https://reactnative.dev/) with [Expo](https://expo.dev/)
+- **Navigation**: [Expo Router](https://docs.expo.dev/routing/introduction/) (File-based routing)
+- **Backend**: [Firebase](https://firebase.google.com/) (Authentication & Cloud Firestore)
+- **Styling**: Vanilla React Native StyleSheet with a custom design system.
+- **Animations**: [React Native Reanimated](https://docs.swmansion.com/react-native-reanimated/)
+- **Data Handling**: `date-fns` for scheduling and custom utility formatters.
 
-   ```bash
-   npx expo start
-   ```
+## 🚀 Getting Started
 
-In the output, you'll find options to open the app in a
+### 1. Prerequisites
+- Node.js (v18 or later)
+- npm or yarn
+- Expo Go app on your mobile device (to preview)
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
+### 2. Installation
 ```bash
-npm run reset-project
+# Install dependencies
+npm install
+
+# Install EAS CLI (for builds)
+npm install -g eas-cli
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### 3. Firebase Configuration
+Ensure your Firebase configuration is correctly set up in `src/services/firebase.ts`. You will need:
+- `apiKey`
+- `authDomain`
+- `projectId`
+- `storageBucket`
+- `messagingSenderId`
+- `appId`
 
-## Learn more
+### 4. Running Locally
+```bash
+# Start the project
+npx expo start
+```
+Scan the QR code with your phone to open the app in **Expo Go**.
 
-To learn more about developing your project with Expo, look at the following resources:
+## 📱 Building for Android (APK)
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+This project is pre-configured for **EAS Build**. To generate a standalone Android APK:
 
-## Join the community
+1. Log in to Expo: `eas login`
+2. Run the preview build:
+   ```bash
+   eas build -p android --profile preview
+   ```
+3. Once the build finishes, download the `.apk` from the provided link and install it on your device.
 
-Join our community of developers creating universal apps.
+## 📂 Project Structure
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- `app/`: Expo Router screens and navigation layouts.
+- `src/components/`: Reusable UI components (Inputs, Buttons, Hotel Cards).
+- `src/constants/`: Design tokens, colors, and theme settings.
+- `src/context/`: React Context providers for Auth and Location.
+- `src/services/`: Firebase initialization and service logic.
+- `src/data/`: Static hotel catalog and JSON assets.
+- `src/types/`: TypeScript interfaces and type definitions.
+
+---
+*Created with ❤️ for premium travel experiences in Pakistan.*

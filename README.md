@@ -85,4 +85,3 @@ This project is pre-configured for **EAS Build**. To generate a standalone Andro
 - `src/types/`: TypeScript interfaces and type definitions.
 
 ---
-*Created with ❤️ for premium travel experiences in Pakistan.*
